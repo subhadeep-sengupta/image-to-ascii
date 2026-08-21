@@ -1,0 +1,11 @@
+[package]
+name = "image-to-ascii"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[dependencies]
+cranelift = "0.135.0"
+image = "0.25.10"
